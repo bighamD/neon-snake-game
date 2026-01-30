@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON SNAKE - 霓虹贪吃蛇</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1 class="title">NEON SNAKE</h1>
+            <div class="scores">
+                <div class="score-box">
+                    <span class="score-label">SCORE</span>
+                    <span class="score-value" id="currentScore">0</span>
+                </div>
+                <div class="score-box highscore">
+                    <span class="score-label">BEST</span>
+                    <span class="score-value" id="highScore">0</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas"></canvas>
+            <div class="overlay" id="overlay">
+                <div class="overlay-content">
+                    <h2 class="overlay-title" id="overlayTitle">READY PLAYER ONE</h2>
+                    <p class="overlay-subtitle" id="overlaySubtitle">Press SPACE to start</p>
+                    <button class="start-btn" id="startBtn">START GAME</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="control-row">
+                <button class="control-btn" id="upBtn">▲</button>
+            </div>
+            <div class="control-row">
+                <button class="control-btn" id="leftBtn">◄</button>
+                <button class="control-btn" id="downBtn">▼</button>
+                <button class="control-btn" id="rightBtn">►</button>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p class="footer-text">Use Arrow Keys or WASD to move</p>
+            <p class="footer-text">Press SPACE to pause</p>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
